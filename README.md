@@ -7,6 +7,7 @@ Landing page da SYG Carretos (Zona Leste de São Paulo).
 - `imagens/`: fotos originais.
 - `logo-kit/`: logo em SVG e PNG, ícones, apresentação e guia de uso.
 - `logo-conceitos/`: os três conceitos iniciais do logo.
+- `video-instagram/`: Reels de apresentação dos serviços e a capa.
 
 ## Publicação
 
